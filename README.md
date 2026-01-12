@@ -1,48 +1,65 @@
-# test-select-item
+# Items Selection Widget
 
-This template should help get you started developing with Vue 3 in Vite.
+## 📋 О проекте
 
-## Recommended IDE Setup
+Реализация интерактивного интерфейса для выбора вещей с визуальным разделением на пользовательские и доступные предметы.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 🎯 Цель задачи
 
-## Recommended Browser Setup
+Создать рабочую страницу с механизмом выбора предметов:
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+### 📊 Логика работы:
+- **Левый нижний блок**: множественный выбор (1-6 элементов)
+- **Правый нижний блок**: одиночный выбор (1 элемент)
+- **Верхние блоки**: отображение текущего выбора
 
-## Type Support for `.vue` Imports in TS
+## 🛠 Технологический стек
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+| Технология | Назначение |
+|------------|------------|
+| **Vue 3** | Фронтенд-фреймворк с Composition API |
+| **TypeScript** | Статическая типизация |
+| **SCSS** | Препроцессор CSS с модулями |
+| **Pinia** | State management (Composition API) |
+| **Feature-Sliced Design** | Архитектурная методология |
+| **CSS Custom Properties** | Дизайн-токены и темизация |
 
-## Customize configuration
+## 🚀 Установка и запуск
+1. Клонирование репозитория
+git clone <repository-url>
+cd items-selection
 
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+2. Установка зависимостей
 npm install
-```
 
-### Compile and Hot-Reload for Development
-
-```sh
+3. Запуск в режиме разработки
 npm run dev
-```
 
-### Type-Check, Compile and Minify for Production
-
-```sh
+4. Сборка для production
 npm run build
-```
 
-### Lint with [ESLint](https://eslint.org/)
+5. Превью сборки
+npm run preview
 
-```sh
-npm run lint
-```
+
+## 🏆 Ключевые решения
+
+1. **Архитектура FSD**
+  - Чёткое разделение слоёв
+  - Простое масштабирование
+  - Переиспользование кода
+
+2. **CSS Custom Properties**
+  - Централизованное управление стилями
+  - Лёгкая темизация
+  - Консистентность дизайна
+
+3. **TypeScript**
+  - Предотвращение runtime-ошибок
+  - Автодополнение в IDE
+  - Самодокументирующийся код
+
+4. **Composition API**
+  - Логическая группировка кода
+  - Переиспользование логики
+  - Лучшая типобезопасность
